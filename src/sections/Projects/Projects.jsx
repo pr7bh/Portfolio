@@ -12,6 +12,7 @@ import styles from "./ProjectsStyles.module.css";
 import geomind from "../../assets/geomind.webp";
 import syncora from "../../assets/syncora.webp";
 import overhead from "../../assets/overhead.webp";
+import apexGt from "../../assets/apex-gt.webp";
 import realEstate from "../../assets/real-estate.webp";
 import netflix from "../../assets/netflix.webp";
 import cryptoverse from "../../assets/cryptoverse.webp";
@@ -42,6 +43,14 @@ const items = [
     link: "https://overhead-by-prabh.vercel.app/",
     note: "Planes refresh every 3 minutes, so the map can be empty for a minute or two.",
     accent: "#ffcc1f",
+  },
+  {
+    src: apexGt,
+    alt: "APEX GT: classic GT race cars charging through a circuit apex with headlights lit",
+    title: "APEX GT",
+    subtitle: "3D browser racing game • Three.js • Web Audio",
+    link: "https://car-race-by-prabh.vercel.app/",
+    accent: "#ff3b30",
   },
   {
     src: realEstate,

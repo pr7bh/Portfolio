@@ -55,6 +55,21 @@ export const CASE_STUDIES = {
       { label: "OpenStreetMap", url: "https://www.openstreetmap.org/copyright" },
     ],
   },
+  "APEX GT": {
+    kind: "3D browser racing game",
+    overview:
+      "A 3D grand touring racer built to run straight in the browser. Pick a circuit, choose a GT car, drift through corners to charge nitro and race three AI rivals — with procedural sound and touch controls for mobile.",
+    built: [
+      "Three procedural 3D circuits built on spline curves — Suncoast GP, Alpine Hairpins and Neon Harbor — with HDRI sky reflections, PBR textures, dynamic shadows and instanced scenery.",
+      "Three playable GT cars (GT-R Viper, Apex 911 and Valkyrie V8) with clearcoat paint, steering and spinning wheels, suspension pitch and roll, rear LED lightbars and nitro exhaust flames, plus GLTF model loading with procedural fallback.",
+      "Arcade-sim driving physics with launch boost on green, corner drifting that charges nitro, spark collisions, wrong-way detection and three AI difficulty tiers (Club, Pro, Ace).",
+      "Procedural Web Audio engine synth tuned per car with gearshift pops, pink-noise tire scrub, nitro rush, lap chimes and finish fanfare.",
+      "Full race HUD with live canvas minimap, RPM and gear speedometer, split/best lap timers, three camera modes (Chase, Far, Hood), persistent localStorage track records and mobile touch controls.",
+    ],
+    flow: ["Three.js scene & HDRI", "Spline circuits & PBR tracks", "Driving physics & AI rivals", "UnrealBloom post-processing", "HUD, minimap & Web Audio"],
+    stack: ["Three.js", "JavaScript (ES modules)", "Vite", "WebGL / GLTF", "Web Audio API", "HTML5 Canvas"],
+    repo: "https://github.com/pr7bh/car-race-by-prabh",
+  },
   "Real Estate": {
     kind: "Full-stack property marketplace",
     overview:
